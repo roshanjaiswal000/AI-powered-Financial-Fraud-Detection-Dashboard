@@ -110,7 +110,7 @@ strftime('%Y-%m-%d', transaction_date) AS date
 - ✅ Advanced SQL: window functions, CTEs, conditional aggregation
 - ✅ Scikit-learn: ensemble models, feature engineering, model evaluation
 - ✅ Streamlit: multi-page app, caching, custom CSS, Plotly charts
-- ✅ Production patterns: caching, modular code, error handling
+- ✅ Production patterns: caching, modular code, error hanlingg
 
 ---
 
